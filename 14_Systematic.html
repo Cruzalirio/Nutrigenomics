@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>12&nbsp; Systematic Review – Design of Experimental Studies and Statistics Applied to Nutrigenomics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./referencias.html" rel="next">
+<link href="./08_Practica_AI4FoodDB.html" rel="prev">
+<link href="./Figures/atlas.jpeg" rel="icon" type="image/jpeg">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c1fb50ddeaf1d2259f700215d6c8968c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-4d8c1e2bde13e73229998c66347c1b20.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c1fb50ddeaf1d2259f700215d6c8968c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./14_Systematic.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Systematic Review</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Design of Experimental Studies and Statistics Applied to Nutrigenomics</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/Cruzalirio/Nutrigenomics" title="Ejecutar el código" class="quarto-navigation-tool px-1" aria-label="Ejecutar el código"><i class="bi bi-github"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo oscuro"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Alternar modo lector">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Introduction</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_TypesStudies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Overview</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_FirstR.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Variable Classification and R</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_ProbOddsChiCuadrado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Probability</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_Odds.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Odds</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_Descriptiva.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Descriptive Statistics</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_Descriptiva2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Multivariate Descriptive Statistics</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_PCAEnglish.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Principal component Analysis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_PCAInEnglish.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Principal component Analysis (joint some databases)</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_Clustering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Introduction to Clustering</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_Practica_AI4FoodDB.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Final Practice of Multivariate Analysis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_Systematic.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Systematic Review</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#what-is-a-systematic-review-and-why-does-it-matter-in-nutrigenomics" id="toc-what-is-a-systematic-review-and-why-does-it-matter-in-nutrigenomics" class="nav-link active" data-scroll-target="#what-is-a-systematic-review-and-why-does-it-matter-in-nutrigenomics"><span class="header-section-number">12.1</span> What Is a Systematic Review, and Why Does It Matter in Nutrigenomics?</a></li>
+  <li><a href="#formulating-the-research-question-and-designing-the-search-strategy" id="toc-formulating-the-research-question-and-designing-the-search-strategy" class="nav-link" data-scroll-target="#formulating-the-research-question-and-designing-the-search-strategy"><span class="header-section-number">12.2</span> Formulating the Research Question and Designing the Search Strategy</a></li>
+  <li><a href="#screening-studies-extracting-data-and-assessing-risk-of-bias" id="toc-screening-studies-extracting-data-and-assessing-risk-of-bias" class="nav-link" data-scroll-target="#screening-studies-extracting-data-and-assessing-risk-of-bias"><span class="header-section-number">12.3</span> Screening Studies, Extracting Data, and Assessing Risk of Bias</a></li>
+  <li><a href="#synthesizing-evidence-narrative-synthesis-meta-analysis-and-heterogeneity" id="toc-synthesizing-evidence-narrative-synthesis-meta-analysis-and-heterogeneity" class="nav-link" data-scroll-target="#synthesizing-evidence-narrative-synthesis-meta-analysis-and-heterogeneity"><span class="header-section-number">12.4</span> Synthesizing Evidence: Narrative Synthesis, Meta-Analysis, and Heterogeneity</a></li>
+  <li><a href="#reporting-the-review-interpreting-conclusions-and-classroom-application" id="toc-reporting-the-review-interpreting-conclusions-and-classroom-application" class="nav-link" data-scroll-target="#reporting-the-review-interpreting-conclusions-and-classroom-application"><span class="header-section-number">12.5</span> Reporting the Review, Interpreting Conclusions, and Classroom Application</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Cruzalirio/Nutrigenomics/edit/main/14_Systematic.qmd" class="toc-action"><i class="bi bi-github"></i>Editar esta página</a></li><li><a href="https://github.com/Cruzalirio/Nutrigenomics/issues/new" class="toc-action"><i class="bi empty"></i>Informar sobre problema</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Systematic Review</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="what-is-a-systematic-review-and-why-does-it-matter-in-nutrigenomics" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="what-is-a-systematic-review-and-why-does-it-matter-in-nutrigenomics"><span class="header-section-number">12.1</span> What Is a Systematic Review, and Why Does It Matter in Nutrigenomics?</h2>
+<p>A systematic review is a research study that uses explicit, predefined, and reproducible methods to identify, select, critically appraise, and synthesize the available evidence addressing a focused question. Unlike a traditional narrative review, it does not depend primarily on the author’s choice of papers or on a loosely defined search. Its methods should be sufficiently transparent for another research team to understand how the conclusions were reached and, in principle, repeat the process.</p>
+<p>This distinction is particularly important in nutrigenomics. Research on interactions between diet, genetic variation, gene expression, epigenetic regulation, and health outcomes often produces apparently inconsistent findings. For example, some studies may suggest that a particular genetic variant modifies the response of blood lipids to dietary fat, while others report little or no evidence of interaction. Differences in ancestry, sample size, dietary assessment, study design, statistical modeling, and outcome measurement may explain part of this disagreement. A systematic review aims to assess the full body of relevant evidence rather than favoring a few compelling findings.</p>
+<p>Consider the question: <em>Does the association between dietary saturated fat intake and LDL cholesterol differ according to APOE genotype in adults?</em> A narrative review might describe several influential studies. A systematic review would specify which populations, exposures, genotypes, outcomes, and study designs are eligible; search multiple relevant databases; document decisions about inclusion; assess risk of bias; and synthesize results with explicit attention to whether the reported gene–diet interaction is credible.</p>
+<p>Three concepts must be distinguished:</p>
+<ul>
+<li><strong>Narrative review:</strong> a useful overview or interpretation of a topic, but not necessarily based on exhaustive, reproducible study identification and selection.</li>
+<li><strong>Systematic review:</strong> a structured process for identifying, appraising, and synthesizing evidence. It can include qualitative or quantitative synthesis.</li>
+<li><strong>Meta-analysis:</strong> a statistical technique for combining compatible numerical estimates across studies. A systematic review may include a meta-analysis, but combining estimates is not always scientifically justified.</li>
+</ul>
+<p>A systematic review does not automatically produce strong evidence. Its conclusions are constrained by the quality, comparability, and completeness of the underlying studies. In nutrigenomics, particular caution is needed with small interaction effects, multiple genetic tests, population stratification, and findings that have not been independently replicated.</p>
+<p><strong>Learning objective:</strong> By the end of this session, students should be able to distinguish review types and explain why a systematic approach is essential when interpreting heterogeneous gene–diet evidence.</p>
+</section>
+<section id="formulating-the-research-question-and-designing-the-search-strategy" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="formulating-the-research-question-and-designing-the-search-strategy"><span class="header-section-number">12.2</span> Formulating the Research Question and Designing the Search Strategy</h2>
+<p>The research question determines every subsequent methodological decision. A broad question such as <em>How does nutrition affect genes?</em> is not sufficiently precise for a manageable systematic review. A better question specifies the population, dietary exposure or intervention, genetic or molecular characteristic, comparator, and outcome.</p>
+<p>The <strong>PICO framework</strong> is particularly useful for intervention questions:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>Meaning</th>
+<th>Example in nutrigenomics</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P</td>
+<td>Population</td>
+<td>Adults aged 18 years or older</td>
+</tr>
+<tr class="even">
+<td>I</td>
+<td>Intervention or exposure</td>
+<td>Higher versus lower saturated fat intake</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>Comparator</td>
+<td>Lower intake or another defined dietary pattern</td>
+</tr>
+<tr class="even">
+<td>O</td>
+<td>Outcome</td>
+<td>LDL cholesterol concentration</td>
+</tr>
+</tbody>
+</table>
+<p>For a gene–diet interaction review, PICO should be extended explicitly to include the <strong>genetic modifier</strong> (for example, APOE genotype) and the <strong>interaction estimand</strong>: is the aim to estimate the dietary effect within genotype strata, or to test whether the dietary effect differs between genotypes? These are not interchangeable questions. For observational exposure studies, PECO (Population, Exposure, Comparator, Outcome) may be a more natural framework.</p>
+<p>Before searching, the review team should write a <strong>protocol</strong> specifying the question, eligibility criteria, information sources, search strategy, screening procedures, data items, risk-of-bias assessment, and synthesis plan. Where eligible, a health-related systematic review can be registered in <strong>PROSPERO</strong>; other protocols may be deposited in an appropriate public repository such as OSF. Registration helps distinguish prespecified analyses from decisions made after observing study results.</p>
+<p>A search strategy should combine concepts with Boolean operators and use both free-text terms and controlled vocabulary where available. An illustrative PubMed-style free-text search is:</p>
+<blockquote class="blockquote">
+<p>(“APOE” OR “apolipoprotein E”) AND (“saturated fat” OR “dietary fat” OR “fat intake”) AND (“LDL cholesterol” OR “low-density lipoprotein”)</p>
+</blockquote>
+<p>This is a <strong>teaching example</strong>, not a validated final search. A comprehensive search should be adapted to each database, tested against known relevant articles, and expanded with appropriate synonyms, spelling variants, and subject headings. Avoid requiring terms such as <em>interaction</em> in every record if doing so would exclude studies that report subgroup or interaction analyses without using that word in the title or abstract.</p>
+<p>Relevant information sources may include <strong>PubMed/MEDLINE</strong>, <strong>Embase</strong>, <strong>Web of Science</strong>, and <strong>Scopus</strong>, depending on access and the question. Citation chasing and reference-list screening can supplement database searching. Google Scholar can help identify additional material, but its search behavior and result ordering make it difficult to use as the sole reproducible source. Record the exact search strings, databases, interfaces, dates, and any limits imposed.</p>
+<p>Eligibility criteria should be determined <strong>before</strong> screening. For the APOE example, the team might include human studies in adults that quantify dietary fat exposure, assess APOE genotype, report LDL cholesterol, and provide enough information to evaluate a genotype-specific association or interaction. Animal or cell experiments could be excluded if the question concerns human clinical evidence. Language, publication year, and study-design restrictions require justification rather than convenience.</p>
+<p><strong>Key principle:</strong> A well-defined question and reproducible search protect the review from selective inclusion of studies that support a preferred biological explanation.</p>
+</section>
+<section id="screening-studies-extracting-data-and-assessing-risk-of-bias" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="screening-studies-extracting-data-and-assessing-risk-of-bias"><span class="header-section-number">12.3</span> Screening Studies, Extracting Data, and Assessing Risk of Bias</h2>
+<p>After searching, export records to a reference manager or screening platform, remove duplicates, and screen studies against the prespecified eligibility criteria. The selection process normally has two stages: title/abstract screening and full-text assessment. Ideally, <strong>two reviewers independently</strong> assess eligibility, resolve disagreements through discussion, and consult a third reviewer when necessary. Tools such as <strong>Rayyan</strong> can support this workflow, but they do not replace scientific judgment.</p>
+<p>The <strong>PRISMA 2020 flow diagram</strong> makes the selection process visible. For example, suppose a search retrieves 500 records and 100 duplicates are removed. The remaining 400 records are screened; 300 are excluded at title/abstract stage; 100 reports are sought for full-text assessment; and 75 are excluded with documented reasons, leaving 25 included studies. These figures are <strong>hypothetical</strong> and illustrate the accounting process only. Importantly, a <em>record</em>, a <em>report</em>, and a <em>study</em> are not necessarily the same thing: multiple papers may describe one study, and the flow diagram must account for that distinction.</p>
+<p>A standardized extraction form should capture at least:</p>
+<ul>
+<li><strong>Study identity and design:</strong> authors, year, country, cohort or trial, recruitment setting, and follow-up duration.</li>
+<li><strong>Population:</strong> sample size, age, sex distribution, ancestry or population background, health status, and inclusion criteria.</li>
+<li><strong>Dietary assessment:</strong> food-frequency questionnaire, recall, dietary record, biomarker, or controlled feeding protocol; exposure units and dietary contrasts.</li>
+<li><strong>Genetic or molecular measures:</strong> variant identifiers, genotype coding, genotyping quality control, gene-expression platform, tissue, and timing of sample collection, as relevant.</li>
+<li><strong>Outcomes:</strong> measurement method, units, assessment time, and whether the outcome was prespecified.</li>
+<li><strong>Statistical results:</strong> effect estimate, standard error or confidence interval, covariate adjustments, subgroup results, and formal gene–diet interaction estimates where available.</li>
+<li><strong>Study limitations:</strong> missing data, selection processes, confounding, multiple testing, funding, and conflicts of interest.</li>
+</ul>
+<p>For nutrigenomics, extraction must preserve the <strong>meaning of the effect estimate</strong>. A genotype-stratified association is not itself evidence of interaction. For example, finding a statistically significant dietary association in one genotype group but not another does <strong>not</strong> establish that the two associations differ. A direct interaction contrast, its uncertainty, and the underlying model are more informative.</p>
+<p>Risk of bias should be assessed with a tool appropriate to the design and question. <strong>RoB 2</strong> is designed for randomized trials; <strong>ROBINS-I</strong> addresses non-randomized studies of interventions. For observational exposure questions, select a suitable design-specific framework and justify it rather than applying an intervention tool mechanically. The assessment should examine domains such as confounding, selection, exposure and outcome measurement, missing data, and selective reporting. In genetic analyses, consider population stratification, genotyping error, small genotype subgroups, and uncorrected multiple comparisons.</p>
+<p>Do not confuse <strong>reporting quality</strong>, <strong>risk of bias</strong>, and <strong>certainty of evidence</strong>. A well-written paper can still be biased, and several individually credible studies may still yield low certainty because their findings are inconsistent or imprecise. The <strong>GRADE</strong> approach can be considered when assessing certainty for relevant outcomes, with adaptations appropriate to the type of question.</p>
+<p><strong>Practical checkpoint:</strong> Students should be able to explain why a paper was included or excluded, extract its actual interaction estimate, and identify at least two plausible sources of bias.</p>
+</section>
+<section id="synthesizing-evidence-narrative-synthesis-meta-analysis-and-heterogeneity" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="synthesizing-evidence-narrative-synthesis-meta-analysis-and-heterogeneity"><span class="header-section-number">12.4</span> Synthesizing Evidence: Narrative Synthesis, Meta-Analysis, and Heterogeneity</h2>
+<p>The synthesis should answer the review question, not simply count how many studies report a <em>p</em>-value below 0.05. First, group studies according to clinically and scientifically meaningful differences: intervention versus observational design, dietary exposure definition, genetic variant, outcome, population, and follow-up. A structured synthesis without meta-analysis should report the direction, magnitude, precision, and consistency of results, together with the credibility of the underlying studies.</p>
+<p>A <strong>meta-analysis</strong> is appropriate only when estimates address sufficiently comparable questions. For example, studies estimating the difference in the effect of saturated fat intake on LDL cholesterol between two APOE genotype groups may be candidates for pooling if their exposure contrasts, genetic coding, outcome units, and interaction definitions can be aligned. Studies reporting odds ratios for disease incidence cannot be combined directly with mean differences in LDL cholesterol without a defensible common estimand or transformation.</p>
+<p>Suppose study <em>i</em> provides an estimated effect <span class="math inline">\(\hat\theta_i\)</span> and its sampling variance <span class="math inline">\(v_i\)</span>. Under a <strong>common-effect model</strong>, the inverse-variance weighted estimate is</p>
+<p><span class="math display">\[
+\hat\theta = \frac{\sum_{i=1}^{k} w_i\hat\theta_i}{\sum_{i=1}^{k} w_i}, \qquad w_i=\frac{1}{v_i}.
+\]</span></p>
+<p>This gives more weight to more precise studies and assumes that all studies estimate the same underlying effect. In a <strong>random-effects model</strong>, the true effects are allowed to vary across studies. A conventional inverse-variance formulation uses weights proportional to <span class="math inline">\(1/\)</span>v_i+^2$$, where <span class="math inline">\(\tau^2\)</span> represents between-study variance. The choice between models must reflect the scientific question and expected heterogeneity, not merely the result of a heterogeneity test.</p>
+<p>A <strong>forest plot</strong> displays each study’s estimate and confidence interval alongside the pooled estimate, when pooling is appropriate. Heterogeneity can be explored through <span class="math inline">\(\tau^2\)</span>, <span class="math inline">\(I^2\)</span>, prediction intervals, subgroup analyses, and sensitivity analyses. The <span class="math inline">\(I^2\)</span> statistic describes the proportion of observed variability attributable to between-study heterogeneity under its assumptions; it is not a direct measure of the size or clinical importance of the differences. With few studies, heterogeneity estimates can be highly uncertain.</p>
+<p>Nutrigenomics introduces several specific synthesis challenges:</p>
+<ul>
+<li><strong>Genetic models:</strong> dominant, recessive, additive, and genotype-specific contrasts may estimate different quantities.</li>
+<li><strong>Ancestry and allele frequency:</strong> genotype distributions and linkage disequilibrium can differ across populations, affecting comparability and generalizability.</li>
+<li><strong>Dietary measurement:</strong> self-reported intake may introduce substantial error, and an absolute intake contrast is not equivalent to a percentage-of-energy substitution.</li>
+<li><strong>Multiplicity:</strong> studies may examine many variants, nutrients, outcomes, and interactions, increasing the risk of chance findings.</li>
+<li><strong>Correlated results:</strong> multiple estimates from the same cohort should not be treated as independent studies.</li>
+<li><strong>Publication and selective-reporting bias:</strong> significant interactions may be more likely to be reported than null results.</li>
+</ul>
+<p>Sensitivity analyses might restrict the synthesis to studies with lower risk of bias, comparable dietary measurements, prespecified interaction tests, or independent cohorts. Subgroup analyses and meta-regression require careful interpretation, especially with few studies, because study-level patterns can be confounded. When meta-analysis is inappropriate, explain precisely why and provide a transparent structured synthesis rather than forcing a pooled estimate.</p>
+<p><strong>Central interpretation rule:</strong> Statistical significance, biological plausibility, and clinical relevance are distinct. A convincing gene–diet interaction requires attention to effect size, uncertainty, replication, bias, and the plausibility of the proposed mechanism.</p>
+</section>
+<section id="reporting-the-review-interpreting-conclusions-and-classroom-application" class="level2" data-number="12.5">
+<h2 data-number="12.5" class="anchored" data-anchor-id="reporting-the-review-interpreting-conclusions-and-classroom-application"><span class="header-section-number">12.5</span> Reporting the Review, Interpreting Conclusions, and Classroom Application</h2>
+<p>A systematic review should communicate not only its conclusions but also <strong>how those conclusions were produced</strong>. <strong>PRISMA 2020</strong> provides a reporting checklist and flow diagram for systematic reviews. It is a reporting guideline, not a complete manual for conducting the review. A well-reported manuscript normally explains the rationale and objectives; protocol and registration; eligibility criteria; information sources and search strategies; selection and extraction procedures; risk-of-bias methods; synthesis methods; results; limitations; and implications.</p>
+<p>The discussion should separate three levels of inference. First, <strong>what was observed</strong>: for example, whether reported interaction estimates tended to be positive, negative, or close to zero. Second, <strong>how reliable the evidence is</strong>: whether findings are robust to study design, measurement error, confounding, multiplicity, and sensitivity analyses. Third, <strong>what can reasonably be concluded</strong>: whether the evidence supports a reproducible genotype-dependent dietary response or remains insufficient for personalized dietary recommendations.</p>
+<p>For a master’s course in nutrigenomics, a useful classroom exercise is to design a mini-protocol around the question: <em>Does APOE genotype modify the association between dietary saturated fat intake and LDL cholesterol in adults?</em> Students work in small groups and produce the following five deliverables:</p>
+<ol type="1">
+<li><strong>Research question:</strong> Define the population, dietary contrast, genotype comparison, outcome, and target interaction effect.</li>
+<li><strong>Search strategy:</strong> Draft a database-specific search, identify relevant synonyms, and explain which databases will be searched.</li>
+<li><strong>Eligibility criteria:</strong> State inclusion and exclusion rules, including how observational and intervention studies will be handled.</li>
+<li><strong>Extraction and appraisal plan:</strong> List essential variables, identify a suitable risk-of-bias approach, and explain how multiple reports from one cohort will be managed.</li>
+<li><strong>Synthesis decision:</strong> Specify when a meta-analysis would be defensible, which effect measure would be combined, and what would be reported if pooling were inappropriate.</li>
+</ol>
+<p>A practical 90-minute lesson can allocate approximately <strong>15 minutes</strong> to the purpose and types of reviews, <strong>25 minutes</strong> to question formulation and search design, <strong>20 minutes</strong> to screening and appraisal, <strong>15 minutes</strong> to synthesis and interpretation, and <strong>15 minutes</strong> to group discussion of the mini-protocol. If more teaching time is available, the protocol exercise can become an assessed assignment, with students submitting a reproducible search strategy and a completed extraction template.</p>
+<p><strong>Final takeaways:</strong> A systematic review is original research based on a transparent method. A meta-analysis is optional and requires compatible effect estimates. In nutrigenomics, the most important safeguards are careful definition of gene–diet interactions, rigorous assessment of bias and multiplicity, attention to population differences, and conclusions that do not exceed the strength of the evidence.</p>
+<p><strong>Recommended methodological resources:</strong> <a href="https://www.prisma-statement.org/prisma-2020">PRISMA 2020</a>, <a href="https://training.cochrane.org/handbook">Cochrane Handbook for Systematic Reviews of Interventions</a>, <a href="https://www.crd.york.ac.uk/prospero/">PROSPERO</a>, <a href="https://www.rayyan.ai/">Rayyan</a>, and <a href="https://www.gradeworkinggroup.org/">GRADE</a>.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Cruzalirio\.github\.io\/Nutrigenomics");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./08_Practica_AI4FoodDB.html" class="pagination-link" aria-label="Final Practice of Multivariate Analysis">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Final Practice of Multivariate Analysis</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./referencias.html" class="pagination-link" aria-label="References">
+        <span class="nav-page-text">References</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Design of Experimental Studies and Statistics Applied to Nutrigenomics</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Cruzalirio/Nutrigenomics/edit/main/14_Systematic.qmd" class="toc-action"><i class="bi bi-github"></i>Editar esta página</a></li><li><a href="https://github.com/Cruzalirio/Nutrigenomics/issues/new" class="toc-action"><i class="bi empty"></i>Informar sobre problema</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>This book has been created with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
