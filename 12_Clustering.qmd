@@ -256,7 +256,7 @@ The silhouette ranges from –1 to 1. Values close to **1** indicate that the ob
 ```{r}
 
 set.seed(123)
-km3 <- kmeans(num_scaled, centers = 2, nstart = 25)
+km3 <- kmeans(num_scaled, centers = 3, nstart = 25)
 dist_matrix <- dist(num_scaled)
 sil_km <- silhouette(km3$cluster, dist_matrix)
 
@@ -396,6 +396,15 @@ $$
 where \(\mu_j\) denotes the mean of a variable within cluster \(j\).
 
 A significant result indicates that at least one of the cluster means differs from the others.
+
+```{r}
+TablaAnova <- aov(current_weight_kg~ cluster, data=Total_mean)
+summary(TablaAnova)
+```
+```{r}
+TablaAnova <- aov(muscle_mass_perc~ cluster, data=Total_mean)
+summary(TablaAnova)
+```
 
 ```{r}
 numeric_vars <- names(

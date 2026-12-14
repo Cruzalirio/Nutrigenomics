@@ -1,0 +1,120 @@
+# Systematic Review
+##  What Is a Systematic Review, and Why Does It Matter in Nutrigenomics?
+
+A systematic review is a research study that uses explicit, predefined, and reproducible methods to identify, select, critically appraise, and synthesize the available evidence addressing a focused question. Unlike a traditional narrative review, it does not depend primarily on the author's choice of papers or on a loosely defined search. Its methods should be sufficiently transparent for another research team to understand how the conclusions were reached and, in principle, repeat the process.
+
+This distinction is particularly important in nutrigenomics. Research on interactions between diet, genetic variation, gene expression, epigenetic regulation, and health outcomes often produces apparently inconsistent findings. For example, some studies may suggest that a particular genetic variant modifies the response of blood lipids to dietary fat, while others report little or no evidence of interaction. Differences in ancestry, sample size, dietary assessment, study design, statistical modeling, and outcome measurement may explain part of this disagreement. A systematic review aims to assess the full body of relevant evidence rather than favoring a few compelling findings.
+
+Consider the question: *Does the association between dietary saturated fat intake and LDL cholesterol differ according to APOE genotype in adults?* A narrative review might describe several influential studies. A systematic review would specify which populations, exposures, genotypes, outcomes, and study designs are eligible; search multiple relevant databases; document decisions about inclusion; assess risk of bias; and synthesize results with explicit attention to whether the reported gene–diet interaction is credible.
+
+Three concepts must be distinguished:
+
+- **Narrative review:** a useful overview or interpretation of a topic, but not necessarily based on exhaustive, reproducible study identification and selection.
+- **Systematic review:** a structured process for identifying, appraising, and synthesizing evidence. It can include qualitative or quantitative synthesis.
+- **Meta-analysis:** a statistical technique for combining compatible numerical estimates across studies. A systematic review may include a meta-analysis, but combining estimates is not always scientifically justified.
+
+A systematic review does not automatically produce strong evidence. Its conclusions are constrained by the quality, comparability, and completeness of the underlying studies. In nutrigenomics, particular caution is needed with small interaction effects, multiple genetic tests, population stratification, and findings that have not been independently replicated.
+
+**Learning objective:** By the end of this session, students should be able to distinguish review types and explain why a systematic approach is essential when interpreting heterogeneous gene–diet evidence.
+
+## Formulating the Research Question and Designing the Search Strategy
+
+The research question determines every subsequent methodological decision. A broad question such as *How does nutrition affect genes?* is not sufficiently precise for a manageable systematic review. A better question specifies the population, dietary exposure or intervention, genetic or molecular characteristic, comparator, and outcome.
+
+The **PICO framework** is particularly useful for intervention questions:
+
+| Component | Meaning | Example in nutrigenomics |
+|------------------------|------------------------|------------------------|
+| P | Population | Adults aged 18 years or older |
+| I | Intervention or exposure | Higher versus lower saturated fat intake |
+| C | Comparator | Lower intake or another defined dietary pattern |
+| O | Outcome | LDL cholesterol concentration |
+
+For a gene–diet interaction review, PICO should be extended explicitly to include the **genetic modifier** (for example, APOE genotype) and the **interaction estimand**: is the aim to estimate the dietary effect within genotype strata, or to test whether the dietary effect differs between genotypes? These are not interchangeable questions. For observational exposure studies, PECO (Population, Exposure, Comparator, Outcome) may be a more natural framework.
+
+Before searching, the review team should write a **protocol** specifying the question, eligibility criteria, information sources, search strategy, screening procedures, data items, risk-of-bias assessment, and synthesis plan. Where eligible, a health-related systematic review can be registered in **PROSPERO**; other protocols may be deposited in an appropriate public repository such as OSF. Registration helps distinguish prespecified analyses from decisions made after observing study results.
+
+A search strategy should combine concepts with Boolean operators and use both free-text terms and controlled vocabulary where available. An illustrative PubMed-style free-text search is:
+
+> ("APOE" OR "apolipoprotein E") AND ("saturated fat" OR "dietary fat" OR "fat intake") AND ("LDL cholesterol" OR "low-density lipoprotein")
+
+This is a **teaching example**, not a validated final search. A comprehensive search should be adapted to each database, tested against known relevant articles, and expanded with appropriate synonyms, spelling variants, and subject headings. Avoid requiring terms such as *interaction* in every record if doing so would exclude studies that report subgroup or interaction analyses without using that word in the title or abstract.
+
+Relevant information sources may include **PubMed/MEDLINE**, **Embase**, **Web of Science**, and **Scopus**, depending on access and the question. Citation chasing and reference-list screening can supplement database searching. Google Scholar can help identify additional material, but its search behavior and result ordering make it difficult to use as the sole reproducible source. Record the exact search strings, databases, interfaces, dates, and any limits imposed.
+
+Eligibility criteria should be determined **before** screening. For the APOE example, the team might include human studies in adults that quantify dietary fat exposure, assess APOE genotype, report LDL cholesterol, and provide enough information to evaluate a genotype-specific association or interaction. Animal or cell experiments could be excluded if the question concerns human clinical evidence. Language, publication year, and study-design restrictions require justification rather than convenience.
+
+**Key principle:** A well-defined question and reproducible search protect the review from selective inclusion of studies that support a preferred biological explanation.
+
+## Screening Studies, Extracting Data, and Assessing Risk of Bias
+
+After searching, export records to a reference manager or screening platform, remove duplicates, and screen studies against the prespecified eligibility criteria. The selection process normally has two stages: title/abstract screening and full-text assessment. Ideally, **two reviewers independently** assess eligibility, resolve disagreements through discussion, and consult a third reviewer when necessary. Tools such as **Rayyan** can support this workflow, but they do not replace scientific judgment.
+
+The **PRISMA 2020 flow diagram** makes the selection process visible. For example, suppose a search retrieves 500 records and 100 duplicates are removed. The remaining 400 records are screened; 300 are excluded at title/abstract stage; 100 reports are sought for full-text assessment; and 75 are excluded with documented reasons, leaving 25 included studies. These figures are **hypothetical** and illustrate the accounting process only. Importantly, a *record*, a *report*, and a *study* are not necessarily the same thing: multiple papers may describe one study, and the flow diagram must account for that distinction.
+
+A standardized extraction form should capture at least:
+
+- **Study identity and design:** authors, year, country, cohort or trial, recruitment setting, and follow-up duration.
+- **Population:** sample size, age, sex distribution, ancestry or population background, health status, and inclusion criteria.
+- **Dietary assessment:** food-frequency questionnaire, recall, dietary record, biomarker, or controlled feeding protocol; exposure units and dietary contrasts.
+- **Genetic or molecular measures:** variant identifiers, genotype coding, genotyping quality control, gene-expression platform, tissue, and timing of sample collection, as relevant.
+- **Outcomes:** measurement method, units, assessment time, and whether the outcome was prespecified.
+- **Statistical results:** effect estimate, standard error or confidence interval, covariate adjustments, subgroup results, and formal gene–diet interaction estimates where available.
+- **Study limitations:** missing data, selection processes, confounding, multiple testing, funding, and conflicts of interest.
+
+For nutrigenomics, extraction must preserve the **meaning of the effect estimate**. A genotype-stratified association is not itself evidence of interaction. For example, finding a statistically significant dietary association in one genotype group but not another does **not** establish that the two associations differ. A direct interaction contrast, its uncertainty, and the underlying model are more informative.
+
+Risk of bias should be assessed with a tool appropriate to the design and question. **RoB 2** is designed for randomized trials; **ROBINS-I** addresses non-randomized studies of interventions. For observational exposure questions, select a suitable design-specific framework and justify it rather than applying an intervention tool mechanically. The assessment should examine domains such as confounding, selection, exposure and outcome measurement, missing data, and selective reporting. In genetic analyses, consider population stratification, genotyping error, small genotype subgroups, and uncorrected multiple comparisons.
+
+Do not confuse **reporting quality**, **risk of bias**, and **certainty of evidence**. A well-written paper can still be biased, and several individually credible studies may still yield low certainty because their findings are inconsistent or imprecise. The **GRADE** approach can be considered when assessing certainty for relevant outcomes, with adaptations appropriate to the type of question.
+
+**Practical checkpoint:** Students should be able to explain why a paper was included or excluded, extract its actual interaction estimate, and identify at least two plausible sources of bias.
+
+## Synthesizing Evidence: Narrative Synthesis, Meta-Analysis, and Heterogeneity
+
+The synthesis should answer the review question, not simply count how many studies report a *p*-value below 0.05. First, group studies according to clinically and scientifically meaningful differences: intervention versus observational design, dietary exposure definition, genetic variant, outcome, population, and follow-up. A structured synthesis without meta-analysis should report the direction, magnitude, precision, and consistency of results, together with the credibility of the underlying studies.
+
+A **meta-analysis** is appropriate only when estimates address sufficiently comparable questions. For example, studies estimating the difference in the effect of saturated fat intake on LDL cholesterol between two APOE genotype groups may be candidates for pooling if their exposure contrasts, genetic coding, outcome units, and interaction definitions can be aligned. Studies reporting odds ratios for disease incidence cannot be combined directly with mean differences in LDL cholesterol without a defensible common estimand or transformation.
+
+Suppose study *i* provides an estimated effect $\hat\theta_i$ and its sampling variance $v_i$. Under a **common-effect model**, the inverse-variance weighted estimate is
+
+$$
+\hat\theta = \frac{\sum_{i=1}^{k} w_i\hat\theta_i}{\sum_{i=1}^{k} w_i}, \qquad w_i=\frac{1}{v_i}.
+$$
+
+This gives more weight to more precise studies and assumes that all studies estimate the same underlying effect. In a **random-effects model**, the true effects are allowed to vary across studies. A conventional inverse-variance formulation uses weights proportional to $1/$v_i+\tau\^2\$\$, where $\tau^2$ represents between-study variance. The choice between models must reflect the scientific question and expected heterogeneity, not merely the result of a heterogeneity test.
+
+A **forest plot** displays each study's estimate and confidence interval alongside the pooled estimate, when pooling is appropriate. Heterogeneity can be explored through $\tau^2$, $I^2$, prediction intervals, subgroup analyses, and sensitivity analyses. The $I^2$ statistic describes the proportion of observed variability attributable to between-study heterogeneity under its assumptions; it is not a direct measure of the size or clinical importance of the differences. With few studies, heterogeneity estimates can be highly uncertain.
+
+Nutrigenomics introduces several specific synthesis challenges:
+
+- **Genetic models:** dominant, recessive, additive, and genotype-specific contrasts may estimate different quantities.
+- **Ancestry and allele frequency:** genotype distributions and linkage disequilibrium can differ across populations, affecting comparability and generalizability.
+- **Dietary measurement:** self-reported intake may introduce substantial error, and an absolute intake contrast is not equivalent to a percentage-of-energy substitution.
+- **Multiplicity:** studies may examine many variants, nutrients, outcomes, and interactions, increasing the risk of chance findings.
+- **Correlated results:** multiple estimates from the same cohort should not be treated as independent studies.
+- **Publication and selective-reporting bias:** significant interactions may be more likely to be reported than null results.
+
+Sensitivity analyses might restrict the synthesis to studies with lower risk of bias, comparable dietary measurements, prespecified interaction tests, or independent cohorts. Subgroup analyses and meta-regression require careful interpretation, especially with few studies, because study-level patterns can be confounded. When meta-analysis is inappropriate, explain precisely why and provide a transparent structured synthesis rather than forcing a pooled estimate.
+
+**Central interpretation rule:** Statistical significance, biological plausibility, and clinical relevance are distinct. A convincing gene–diet interaction requires attention to effect size, uncertainty, replication, bias, and the plausibility of the proposed mechanism.
+
+## Reporting the Review, Interpreting Conclusions, and Classroom Application
+
+A systematic review should communicate not only its conclusions but also **how those conclusions were produced**. **PRISMA 2020** provides a reporting checklist and flow diagram for systematic reviews. It is a reporting guideline, not a complete manual for conducting the review. A well-reported manuscript normally explains the rationale and objectives; protocol and registration; eligibility criteria; information sources and search strategies; selection and extraction procedures; risk-of-bias methods; synthesis methods; results; limitations; and implications.
+
+The discussion should separate three levels of inference. First, **what was observed**: for example, whether reported interaction estimates tended to be positive, negative, or close to zero. Second, **how reliable the evidence is**: whether findings are robust to study design, measurement error, confounding, multiplicity, and sensitivity analyses. Third, **what can reasonably be concluded**: whether the evidence supports a reproducible genotype-dependent dietary response or remains insufficient for personalized dietary recommendations.
+
+For a master's course in nutrigenomics, a useful classroom exercise is to design a mini-protocol around the question: *Does APOE genotype modify the association between dietary saturated fat intake and LDL cholesterol in adults?* Students work in small groups and produce the following five deliverables:
+
+1.  **Research question:** Define the population, dietary contrast, genotype comparison, outcome, and target interaction effect.
+2.  **Search strategy:** Draft a database-specific search, identify relevant synonyms, and explain which databases will be searched.
+3.  **Eligibility criteria:** State inclusion and exclusion rules, including how observational and intervention studies will be handled.
+4.  **Extraction and appraisal plan:** List essential variables, identify a suitable risk-of-bias approach, and explain how multiple reports from one cohort will be managed.
+5.  **Synthesis decision:** Specify when a meta-analysis would be defensible, which effect measure would be combined, and what would be reported if pooling were inappropriate.
+
+A practical 90-minute lesson can allocate approximately **15 minutes** to the purpose and types of reviews, **25 minutes** to question formulation and search design, **20 minutes** to screening and appraisal, **15 minutes** to synthesis and interpretation, and **15 minutes** to group discussion of the mini-protocol. If more teaching time is available, the protocol exercise can become an assessed assignment, with students submitting a reproducible search strategy and a completed extraction template.
+
+**Final takeaways:** A systematic review is original research based on a transparent method. A meta-analysis is optional and requires compatible effect estimates. In nutrigenomics, the most important safeguards are careful definition of gene–diet interactions, rigorous assessment of bias and multiplicity, attention to population differences, and conclusions that do not exceed the strength of the evidence.
+
+**Recommended methodological resources:** [PRISMA 2020](https://www.prisma-statement.org/prisma-2020), [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook), [PROSPERO](https://www.crd.york.ac.uk/prospero/), [Rayyan](https://www.rayyan.ai/), and [GRADE](https://www.gradeworkinggroup.org/).

@@ -31,6 +31,7 @@ book:
     - 10_PCAInEnglish.qmd
     - 12_Clustering.qmd
     - 08_Practica_AI4FoodDB.qmd
+    - 14_Systematic.qmd
     - referencias.qmd
 
 bibliography: referencias.bib
